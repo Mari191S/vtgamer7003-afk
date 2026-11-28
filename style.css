@@ -524,3 +524,109 @@ main {
     }
 }
 
+/* SEÇÃO DO CARROSSEL */
+
+.carousel-section {
+    padding: 70px 8%;
+    background-color: #10151f;
+}
+
+/* ÁREA PRINCIPAL */
+
+.carousel {
+    position: relative;
+    max-width: 1000px;
+    height: 450px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #303b4c;
+}
+
+/* GRUPO DE IMAGENS */
+
+.carousel-track {
+    width: 100%;
+    height: 100%;
+}
+
+/* CADA IMAGEM */
+
+.carousel-slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-slide.active {
+    display: block;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* BOTÕES DE NAVEGAÇÃO */
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(16, 21, 31, 0.8);
+    color: #6ee7b7;
+    border: none;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.carousel-btn.prev {
+    left: 15px;
+}
+
+.carousel-btn.next {
+    right: 15px;
+}
+
+/* INDICADORES */
+
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.indicator {
+    width: 10px;
+    height: 10px;
+    background-color: #303b4c;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.indicator.active {
+    background-color: #6ee7b7;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .carousel-section {
+        padding: 50px 6%;
+    }
+
+    .carousel {
+        height: 250px;
+    }
+
+    .carousel-btn {
+        padding: 10px;
+        font-size: 16px;
+    }
+}
+
+
